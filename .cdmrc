@@ -1,0 +1,2 @@
+tabs: ['README.md']
+terminals: ['bash setup/start-db.sh']
